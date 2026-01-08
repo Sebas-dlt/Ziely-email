@@ -1,0 +1,14 @@
+{"id":"aca04f49610c6ee01a5301af7ab01a03","type":"UNKNOWN","start":1767825524364,"name":"GET","status":0}
+{"id":"319cad2be0c982430294efa738197bb4","type":"UNKNOWN","start":1767825524367,"name":"GET","status":0}
+{"id":"aca04f49610c6ee01a5301af7ab01a03","type":"UNKNOWN","start":1767825524364,"name":"GET","end":1767825524604.327,"status":0}
+{"id":"319cad2be0c982430294efa738197bb4","type":"UNKNOWN","start":1767825524367,"name":"GET","end":1767825524605.8354,"status":0}
+{"id":"2e095660498fbf7a6873aa1f996a4b71","type":"flow","start":1767825538643,"name":"classifyIntentFlow","status":0}
+{"id":"2e095660498fbf7a6873aa1f996a4b71","type":"flow","start":1767825538643,"name":"classifyIntentFlow","end":1767825539935.899,"status":0}
+{"id":"f322d71a6f0a79493d9bdd4310852484","type":"flow","start":1767825747187,"name":"classifyIntentFlow","status":0}
+{"id":"f322d71a6f0a79493d9bdd4310852484","type":"flow","start":1767825747187,"name":"classifyIntentFlow","end":1767825748467.943,"status":0}
+{"id":"31ca442f836e3dbe4543f1ef558d9327","type":"flow","start":1767825916596,"name":"criticFlow","status":0}
+{"id":"31ca442f836e3dbe4543f1ef558d9327","type":"flow","start":1767825916596,"name":"criticFlow","end":1767825920929.2236,"status":2}
+{"id":"6e74c4e0180597a1afa3adb35ad85333","type":"flow","start":1767825954247,"name":"interviewerFlow","status":0}
+{"id":"6e74c4e0180597a1afa3adb35ad85333","type":"flow","start":1767825954247,"name":"interviewerFlow","end":1767825955809.2004,"status":2}
+{"id":"b26efd73f04c1839b8ba17f542fa1614","type":"flow","start":1767825976835,"name":"generatePrdFlow","status":0}
+{"id":"b26efd73f04c1839b8ba17f542fa1614","type":"flow","start":1767825976835,"name":"generatePrdFlow","end":1767825981130.991,"status":2}
